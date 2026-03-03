@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/rec">
+        <file>img/batt.svg</file>
+        <file>img/chun_logo.svg</file>
+    </qresource>
+</RCC>
